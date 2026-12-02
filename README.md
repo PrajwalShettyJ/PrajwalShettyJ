@@ -26,6 +26,19 @@ I'm a QA Automation Engineer interested in building reliable, scalable, and high
 - 📚 Continuously learning new technologies and improving my testing skills
 
 ---
+## 💼 Professional Experience
+
+### QA Automation Engineer — Izmo Ltd
+**September 2025 – Present**
+
+- Perform functional, regression, and UI testing of web applications.
+- Develop and maintain automated test scripts using Playwright and JavaScript.
+- Execute automated test suites and monitor results through GitLab CI pipelines.
+- Perform API testing and validate application data using SQL queries.
+- Identify, document, track, and verify defects throughout the testing lifecycle.
+- Collaborate with developers and QA team members to ensure application quality.
+
+---
 
 ## 🛠️ Tech Stack & Tools
 
